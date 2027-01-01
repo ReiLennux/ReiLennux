@@ -10,7 +10,23 @@
 
 </center>
 
-## 🛠  Technologies and tools
+## 📂 Public projects
+
+Catalog of public repositories with purpose, stack and run instructions: [PROYECTOS.md](PROYECTOS.md).
+
+- **ScreenLoop**: local digital signage for Android TV controlled from an Android phone.
+- **SwipeFotos**: Android app to review and delete local photos, GIFs and videos with swipe gestures.
+- **U_life**: Android app for finding rental housing, built with Kotlin, Compose and Firebase.
+- **corazon-de-barro**: React e-commerce platform for Mexican artisans with Stripe payments.
+- **ngCrud**: Angular point of sale and inventory system with Firebase and Cloudinary.
+- **React-Store**: React store frontend with authentication, cart and reusable UI components.
+- **LibraryAstro**: Astro and Vue library management interface.
+- **Bookshop**: .NET microservices example using the Saga pattern and Redis.
+- **Store.ms**: .NET store microservices with auth, products, orders, cart, coupons and Ocelot gateway.
+- **goodcopilot**: portable GitHub Copilot configuration kit for VS Code.
+- **inburro**: offline NuGet package archive and .NET/OSB technical reports.
+
+## 🛠  Technologies and tools
 
 <a name="Technologies"></a>
 
